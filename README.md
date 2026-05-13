@@ -1,3 +1,6 @@
+成熟版本移步：https://github.com/Mxiaobai-GYF/jump-game
+
+
 跳一跳 - 游戏说明
 ==================
 
